@@ -124,7 +124,7 @@
 
 		async function fetchTime() {
 			const timezone = 'America/Chicago';
-			const response = await fetch(`https://worldtimeapi.org/api/timezone/${timezone}`);
+			const response = await fetch(`https://worldtime.timezone.io/api/timezone/${timezone}`); // LEGACY: https://worldtimeapi.org/api/timezone/${timezone}
 			if (!response.ok) {
 				console.error('Failed to fetch time from API');
 				return;
